@@ -23,6 +23,12 @@ function App() {
   <div className="bg-blue-100 p-5 text-red-500 ">hi</div>
   <div className="bg-blue-100 p-5 text-pink-500">kaisi ho</div>   
 </div>
+<div className="flex justify-start gap-5 p-5">
+  <div >01</div>
+  <div>02</div>
+  <div>03</div>
+</div>
+
     </>
     
   )
