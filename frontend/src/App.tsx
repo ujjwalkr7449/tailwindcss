@@ -19,7 +19,9 @@ function App() {
   <div className="bg-blue-100 p-5 text-pink-500">kaisi ho</div>
 </div>
 <div className="grid grid-cols-3 bg-pink-220 gap-5 p-5">
-  
+  <div className="bg-blue-100 text-pink-900 p-5">hello</div>
+  <div className="bg-blue-100 p-5 text-red-500 ">hi</div>
+  <div className="bg-blue-100 p-5 text-pink-500">kaisi ho</div>   
 </div>
     </>
     
